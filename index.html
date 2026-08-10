@@ -1,0 +1,74 @@
+<!doctype html>
+<html>
+  <head>
+    <title>speed</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Speed Calculator</h1>
+
+    <br />
+    <br />
+    <div id="form-div">
+      <form id="myForm">
+        <div class="inputdiv">
+          <div>
+            <label>distance</label>
+            <input
+              type="number"
+              step="any"
+              placeholder="enter distance in KM"
+              id="distance"
+            />
+          </div>
+          <div>
+            <label>time</label>
+            <input
+              type="number"
+              step="any"
+              placeholder="enter the time in hours"
+              id="time"
+            />
+          </div>
+        </div>
+
+        <div class="inputdiv">
+          <input type="submit" value="calculate speed" id="speedBtn" />
+          
+        </div>
+
+        <input type="reset" value="Reset" id="resetBtn" />
+      </form>
+
+      <div
+        style="
+          width: 450px;
+          height: 170px;
+          border: 2px solid black;
+          border-radius: 5px;
+          background-color: #ececec;
+        "
+      >
+        <p
+          style="
+            font-weight: bold;
+            font-size: 21px;
+            margin-top: 0px;
+            background-color: #142d4c;
+            color: white;
+            padding: 5px;
+            text-align: center;
+          "
+        >
+          Calulation Result
+        </p>
+        <p
+          id="output"
+          style="font-size: 17px; padding-left: 10px; margin-top: 5px"
+        ></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
